@@ -81,7 +81,7 @@ class Item(Base):
     last_hash: Mapped[str | None] = mapped_column(String(64), default=None)
     last_polled_at: Mapped[datetime | None] = mapped_column(UTCDateTime, default=None)
 
-    created_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow) njmjmjm,FIELDNAME = models.CommaSeparatedIntegerField()
+      created_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow)  
 
     snapshots: Mapped[list[Snapshot]] = relationship(
         back_populates="item", cascade="all, delete-orphan", passive_deletes=True
